@@ -1,0 +1,10 @@
+{
+    "note": "Giữ nguyên lượt thu2_fliplr (30 ảnh thật + 100 ảnh mô phỏng, lật ngang) và bật thêm ghép ảnh mosaic để thử augmentation nâng cao.",
+    "real": 1,
+    "synth": {"count": 100},
+    "augment": {"fliplr": 1, "mosaic": 1},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+}

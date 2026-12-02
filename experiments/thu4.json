@@ -1,0 +1,10 @@
+{
+    "note": "Giữ nguyên lượt thu3 (30 ảnh thật + 100 ảnh mô phỏng, lật ngang, mosaic) và loại 24 ảnh mô phỏng có nhãn sai bằng synth.exclude.",
+    "real": 1,
+    "synth": {"count": 100, "exclude": "experiments/synth_exclude.txt"},
+    "augment": {"fliplr": 1, "mosaic": 1},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+}

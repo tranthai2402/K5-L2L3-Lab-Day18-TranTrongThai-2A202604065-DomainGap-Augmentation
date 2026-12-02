@@ -1,0 +1,10 @@
+{
+    "note": "Giữ nguyên lượt thu2 (30 ảnh thật + 100 ảnh mô phỏng) và chỉ bật lật ngang fliplr để đo riêng tác động của lật ngang.",
+    "real": 1,
+    "synth": {"count": 100},
+    "augment": {"fliplr": 1},
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+}
